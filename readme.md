@@ -1847,6 +1847,21 @@ Turn your contribution graph into animated SVG art: candlestick stock charts, Ga
   </a>
 </div>
 
+### 115 . [Tianji Ziwei Daily Pillar](https://github.com/xuejinwei97/tianji-ziwei-skill)
+
+A live daily SVG badge displaying the deterministic Chinese Sexagenary Cycle (Heavenly Stem & Earthly Branch) daily pillar, solar term, and dominant Five Element. Zero API key or setup required, edge-cached and auto-updated daily, with `lang` (`en`, `zh-cn`, `zh-tw`) and `theme` (`dark`, `light`) query parameters—interactive preview and embed generator at [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
+
+📍 For example :
+
+<div align="center">
+  <a href="https://tianji-ziwei-a26.pages.dev/embed/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=dark" />
+      <img width="360" alt="Tianji Ziwei Daily Pillar live SVG badge" src="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=light" />
+    </picture>
+  </a>
+</div>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
@@ -2030,6 +2045,41 @@ A chess game for your profile README that visitors play by clicking the board it
 
 <p align="center">
   <a href="https://github.com/DBordeleau"><img width="272" src="https://profile-chess.bannon-pay.workers.dev/board.svg" alt="Markdown Chess board"></a>
+</p>
+
+### 119 . [AutoHorse](https://github.com/autohorsetoplab/autohorse)
+
+Swiss spec-sheet GitHub profile SVG cards (495×195) with a 5-axis radar chart and zero rate-limits. Includes paper and dark themes (light/dark auto-switching via `<picture>`), edge-cached on Cloudflare Workers with no token or sign-up. Build and preview snippets on [autohorse.top](https://autohorse.top).
+
+📍 For example :
+
+<p align="center">
+  <img width="495" src="https://autohorse.top/api/card/torvalds.svg" alt="AutoHorse GitHub Spec-Sheet Card">
+</p>
+
+### 120 . [Open Source Tree](https://github.com/jakalijey/open-source-tree)
+
+Your last twelve months of open source as a living 3D tree. Each merged pull request in someone else's repository is a leaf, the projects they went to are the roots, outside contributors are birds, package downloads are fireflies, and your best OpenSSF criticality score is the phase of the moon. A GitHub Action redraws it every night as an animated image, and clicking it opens the scene so you can walk around the tree. No server and no sign-up.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://jakalijey.github.io/open-source-tree/?u=jakalijey"><img width="720" src="https://raw.githubusercontent.com/jakalijey/open-source-tree/main/docs/tree.webp" alt="Open Source Tree"></a>
+</p>
+
+### 121 . [GitReceipt](https://github.com/gitreceipt/gitreceipt)
+
+Verifiable static SVG receipts for your merged external open-source pull requests. Generated on a dedicated `gitreceipt-data` branch via GitHub Actions with zero PAT and zero backend servers, featuring 4 light/dark themes (`receipt`, `github`, `emission`, `rail`) and client-side offline verification at [gitreceipt.org](https://gitreceipt.org/).
+
+📍 For example :
+
+<p align="center">
+  <a href="https://gitreceipt.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-dark.svg" />
+      <img width="348" src="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-light.svg" alt="GitReceipt external open-source PR ledger card" />
+    </picture>
+  </a>
 </p>
 
 </details>
