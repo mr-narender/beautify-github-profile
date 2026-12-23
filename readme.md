@@ -27,7 +27,6 @@
 
 
 ---
-
 # Hello friends 🖐️
 How are you? If you want to make the look of your github profile more beautiful, you have come to the right place.
 
@@ -41,6 +40,7 @@ How are you? If you want to make the look of your github profile more beautiful,
   - [⚙️ Profile Generator ](#%EF%B8%8F-profile-generator-)
   - [😉 Emojis ](#-emojis)
 - [Give A Star ⭐](#give-a-star-)
+- [Support Me ❤️](#support-me)
 
 # 📌 The first step : Set up the GitHub Repository
 Create a repository with your GitHub username 👇
@@ -368,7 +368,44 @@ A badge generator service that counts views on your markdown file.
 ### 30 . [Topmate Profile Badge](https://github.com/vinitshahdeo/topmate-readme-badge)
 Topmate is a platform to connect 1:1 with your audience & monetise your time better. Basically, [one link](https://topmate.io/vinitshahdeo) to do it all. Even better, you can now add a markdown badge in your GitHub profile README to connect with your community! Try it out here: [topmate-readme-badge.netlify.app](https://topmate-readme-badge.netlify.app/)
 
+### 31 . [terminal-shields](https://github.com/seuthootDev/terminal-shields)
+Shields-style badges drawn as compact neon terminal one-liners. Same URL idea as Shields.io, with themes, Simple Icons logos, and live GitHub/npm badges.
+
+📍 For example :
+<p align="center">
+  <img src="https://terminal-shields.vercel.app/badge/build-passing-brightgreen" alt="build">
+  <img src="https://terminal-shields.vercel.app/badge/qml-41CD52?logo=qt&theme=amber" alt="qt">
+  <img src="https://terminal-shields.vercel.app/github/stars/seuthootDev/terminal-shields" alt="stars">
+</p>
+
 </details>
+
+### 32 . [b59.link view counter badge](https://github.com/icedsg/b59-view-counter-badge)
+A profile views counter that needs no sign-up: add `count=1` to the badge address and each load of the image counts as a view, so it works in a profile README where no script can run. Snippets for Markdown, HTML, React, Astro, Hugo and Jekyll.
+
+📍 For example :
+<p align="center">
+  <img src="https://b59.link/badge.svg?id=09f2e391-6eb5-4b9c-ab92-86cd4cd65adb" alt="views">
+</p>
+
+### 33 . [Discord server badge](https://disdex.io/tools/badge)
+A member count badge and a 30-day growth chart for your Discord server. Nothing to turn on in the server and no bot to add: paste the server's invite link or ID and copy the Markdown.
+
+📍 For example :
+<p align="center">
+  <img src="https://disdex.io/badge/302094807046684672.svg?show=both" alt="Discord server badge">
+</p>
+<p align="center">
+  <img width="420" src="https://disdex.io/badge/302094807046684672/growth.svg" alt="Discord server growth chart">
+</p>
+
+### 34 . [Makerstall badge](https://github.com/juw12/makerstall)
+A small market-stall sign for your profile README that links to your stall: one page with every public project you have, its live page, its stars and, if you add them, its price and where it is listed. No sign-up and no token: type your GitHub name at [juw12.github.io/makerstall](https://juw12.github.io/makerstall/) and press **Copy the badge**.
+
+📍 For example :
+<p align="center">
+  <a href="https://juw12.github.io/makerstall/?u=juw12"><img src="https://juw12.github.io/makerstall/badge.svg" alt="My stall on Makerstall"></a>
+</p>
 
 ---
 
@@ -378,13 +415,25 @@ Topmate is a platform to connect 1:1 with your audience & monetise your time bet
 <details>
  <summary><strong>Click to expand list (1~50)</strong></summary>
 
-### 1 . [github readme stats](https://github.com/anuraghazra/github-readme-stats)
-Dynamically generated stats for your github readmes
+### 1 . [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended)
+Dynamically generate GitHub stats for your READMEs.
 
 📍 For example :
 <p align="center">
-  <img src="https://res.cloudinary.com/anuraghazra/image/upload/v1595174536/grs-themes_l4ynja.png" style="max-width: 100%;" width=400>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact" style="max-width: 100%;" width=400>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=anuraghazra&show=issues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&hide=contribs&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api?username=anuraghazra&show=issues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&hide=contribs&theme=light_github" />
+  </picture>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=4&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=4&theme=light_github" />
+  </picture>
 </p>
 
 ### 2 . [Profile Summary For Github](https://github.com/tipsy/profile-summary-for-github)
@@ -1628,7 +1677,190 @@ A simple badge to display your followers, stars, and repositories
   <img src="https://raw.githubusercontent.com/yuki4266/living-scene/main/previews/footer-autumn.svg" width="384" alt="An animated autumn garden footer with a cat" />
 </p>
 
+### 101 . [Soccer Activity Display](https://github.com/AlexBybye/soccer-activity-display)
+A soccer-themed SVG activity graph that turns up to 200 recent public GitHub events into an attack-pulse chart on a football pitch. It analyzes recent working habits instead of copying the contribution calendar: weighted actions, active days, repositories, dominant event type (play style), and the daily pulse are computed server-side, with a football marking the peak-activity day. Selectable club-inspired color presets keep the same chart style while changing only the accent colors. Presets include Bayern, Real Madrid, Inter Milan, Barcelona, Dortmund, and Manchester City.
 
+📍 For example :
+<p align="center">
+  <a href="https://github.com/AlexBybye/soccer-activity-display">
+    <img src="https://github-readme-attack-pulse.github-readme-attack-pulse.workers.dev/graph?username=AlexBybye&amp;club=bayern" alt="AlexBybye GitHub activity rendered as a soccer attack-pulse graph" width="800">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlexBybye/soccer-activity-display/main/examples/bayern.svg" alt="Static Bayern palette preview for Soccer Activity Display" width="800">
+</p>
+
+Palette examples and the embed parameters are documented in the [Soccer Activity Display README](https://github.com/AlexBybye/soccer-activity-display#palette-previews).
+
+### 102 . [GitHub README Insight Terminal ASCII](https://github.com/seuthootDev/github-readme-insight-terminal-ascii)
+Terminal-style ASCII SVGs of your GitHub contribution graph, stats, streak, and neofetch card — embed with a single URL
+
+📍 For example :
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg?user=seuthootDev&theme=mac&scale=0.6" alt="GitHub README Insight Terminal ASCII" width="720">
+</p>
+
+### 103 . [readme-mark](https://github.com/SylphxAI/readme-mark)
+
+Animated banners, badges, typing text, tech icons, and GitHub stats, streak and trophy cards, each from one URL, with no token or signup. A web studio at [mark.sylphx.com](https://mark.sylphx.com) builds the URLs. Existing capsule-render, shields.io, skill-icons, readme-typing-svg and github-readme-stats URLs work with only the host changed.
+
+📍 For example :
+
+<p align="center">
+  <img src="https://mark.sylphx.com/api/v1/mark/hero.svg?type=waving&color=0:0F172A,50:5B8CFF,100:FF8A3D&height=160&text=Hello%2C%20README&desc=One%20URL%20per%20image" width="100%" alt="readme-mark waving banner" />
+</p>
+
+### 103 . [GitCard Studio](https://github.com/creativecodeco/gitcard-studio)
+
+Dynamic SVG cards generator & live API for GitHub stats, language distribution, commit habits matrix, contribution streak, developer rank, and sponsor tiers with a real-time web studio at [gitcard-studio.creativecode.com.co](https://gitcard-studio.creativecode.com.co/).
+
+📍 For example :
+
+<p align="center">
+  <img src="https://gitcard-studio.creativecode.com.co/api/cards/stats?username=creativecodeco&theme=dark" alt="GitCard Studio Stats Card" width="495" />
+</p>
+
+### 104 . [devtypes.com](https://devtypes.com)
+
+Sign in with GitHub and get your four-letter dev type, one of 16, read once from your own public activity and printed as a thermal-style receipt. Copy the ready snippet to embed the ticket (animated SVG or PNG) or the itemised slip in your profile README. The sign-in token is revoked right after the read. Also has variants for Zodiac signs, D&D class, Greek patron deity, and more.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://devtypes.com/OGBC"><img src="https://devtypes.com/sample/OGBC-slip.png" width="480" alt="devtypes card for the dev type OGBC, the Night Editor" /></a>
+</p>
+
+### 105 . [github-metrics](https://github.com/vsmutok/github-metrics)
+Your whole GitHub story as one live SVG card: activity, streaks, top languages, repository stats, achievement trophies and LeetCode/Codeforces/CodeChef stats. Ships 32 themes and 3 card styles, every section is toggleable, and it needs nothing but an `<img>` in your README.
+
+📍 For example :
+<p align="center">
+  <img width="630" src="https://ghmetric.vercel.app/api/profile?username=vsmutok&theme=github-light&style=modern" alt="github-metrics card">
+</p>
+
+### 106 . [Byteland](https://byteland.dev/readme)
+Your GitHub profile as a pixel-art building in a night city. Every repository is a room, and the ones you pushed to in the last 30 days have their lights on. Type a username on the page and copy one line of markdown; no sign-up, no token. The card is drawn on the server from public GitHub data and refreshes itself.
+
+📍 For example :
+<p align="center">
+  <a href="https://byteland.dev/@kaanisthatyou"><img width="600" src="https://byteland.dev/card/kaanisthatyou.svg" alt="Byteland building card"></a>
+</p>
+
+### 107 . [cute-readme](https://github.com/kimjungminn24/cute-readme)
+A pixel toolbox for your GitHub profile: a mini room editor, a block README builder, link badges, repo cards, a now playing music card, an about me card with typing text, and a guestbook built on GitHub Discussions. Everything is plain SVG made in the browser or by a GitHub Action, so there is no server to keep alive.
+
+📍 For example :
+<p align="center">
+  <a href="https://github.com/kimjungminn24/cute-readme"><img width="600" src="https://raw.githubusercontent.com/kimjungminn24/cute-readme/main/docs/room.svg" alt="cute-readme mini room"></a>
+</p>
+
+### 108 . [Drago](https://github.com/Deepak-Kambala/Drago)
+
+🐉 An animated dragon companion living in your GitHub README that breathes, blinks, and physically evolves through 13 tiers from your real GitHub activity (commits, streaks, and PRs) with dynamic cyberpunk HUD status cards.
+
+📍 For example:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deepak-Kambala/drago/main/assets/dragon.gif" width="550" alt="Drago Evolving Dragon" />
+  <br>
+  <img src="https://raw.githubusercontent.com/Deepak-Kambala/drago/main/assets/dragon-status.svg" width="550" alt="Drago Status Card" />
+</p>
+
+### 109 . [GitHub Planet](https://github.com/nitr0yukkuri/githubplanet)
+
+Turns your public GitHub activity into an interactive 3D planet and shareable profile cards and GIFs for your profile README.
+
+📍 For example :
+
+<p align="center">
+  <img width="450" src="https://raw.githubusercontent.com/nitr0yukkuri/githubplanet/card-assets/profile_card.gif" alt="GitHub Planet profile card">
+</p>
+
+### 110 . [GitShine README stats card](https://gitshine.com/readme-stats)
+
+An animated card with your last twelve months of contributions, all-time total, longest and current streak, stars and top languages. One line of Markdown, four themes (auto light/dark, dark, light, night) and a compact layout; no token or sign-up.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://gitshine.com/stats/torvalds"><img width="600" src="https://gitshine.com/card/torvalds" alt="GitShine README stats card"></a>
+</p>
+
+### 111 . [Commit History](https://github.com/peetzweg/commit-history)
+
+A star-history, but for commits. Watch any GitHub user's commits stack up across their whole lifetime — as one satisfying, rising chart.
+
+📍 For example :
+
+<div align="center">
+  <a href="https://commit-history.com/torvalds">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/torvalds?theme=dark" />
+      <img alt="Linus Torvalds' commit history" src="https://commit-history.com/embed/torvalds" />
+    </picture>
+  </a>
+</div>
+
+### 112 . [Glancecard](https://github.com/gfazioli/glancecard)
+
+A GitHub Action that renders a card of your profile, and one for each repository you pick, every day inside your own repository: no server, no third-party service, just the token every workflow already gets. Seventeen looks, from a dark/light pair that follows the reader's GitHub theme to a green phosphor monitor and a fanfold printout.
+
+📍 For example :
+
+<div align="center">
+  <a href="https://github.com/gfazioli/glancecard">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gfazioli/gfazioli/master/glancecard/profile-dark.svg" />
+      <img width="600" alt="Glancecard profile card" src="https://raw.githubusercontent.com/gfazioli/gfazioli/master/glancecard/profile-light.svg" />
+    </picture>
+  </a>
+</div>
+
+### 113 . [Stats SVG](https://github.com/gh0stintheshe11/Stats-SVG)
+
+An animated, cyberpunk-styled GitHub stats card for your profile README.
+
+📍 For example :
+
+![Stats SVG Card for Torvalds](https://stats-svg.vercel.app/api/github-status?username=torvalds)
+
+### 114 . [Contribution FX](https://github.com/Sur1ive/contribution-fx)
+Turn your contribution graph into animated SVG art: candlestick stock charts, Game of Life, neon signs, constellations, circuit boards and more, in light and dark. Generated daily by a zero-dependency GitHub Action; try it with your username in the [playground](https://sur1ive.github.io/contribution-fx/).
+
+📍 For example :
+
+<div align="center">
+  <a href="https://github.com/Sur1ive/contribution-fx">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/fx2-dark.svg" />
+      <img width="720" alt="Contribution FX fx2: the contribution graph as a candlestick chart" src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/fx2-light.svg" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/life-dark.svg" />
+      <img width="720" alt="Contribution FX life: the contribution graph seeding Conway's Game of Life" src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/life-light.svg" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/neon-dark.svg" />
+      <img width="720" alt="Contribution FX neon: the contribution graph as a flickering neon sign" src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/neon-light.svg" />
+    </picture>
+  </a>
+</div>
+
+### 115 . [Tianji Ziwei Daily Pillar](https://github.com/xuejinwei97/tianji-ziwei-skill)
+
+A live daily SVG badge displaying the deterministic Chinese Sexagenary Cycle (Heavenly Stem & Earthly Branch) daily pillar, solar term, and dominant Five Element. Zero API key or setup required, edge-cached and auto-updated daily, with `lang` (`en`, `zh-cn`, `zh-tw`) and `theme` (`dark`, `light`) query parameters—interactive preview and embed generator at [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
+
+📍 For example :
+
+<div align="center">
+  <a href="https://tianji-ziwei-a26.pages.dev/embed/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=dark" />
+      <img width="360" alt="Tianji Ziwei Daily Pillar live SVG badge" src="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=light" />
+    </picture>
+  </a>
+</div>
 
 ### Outdated
 <details>
@@ -1636,7 +1868,7 @@ A simple badge to display your followers, stars, and repositories
 
 The servers of these projects are down. But they are still interesting for inspiration or forking.
 
-### 98 . [Github Trends](https://github.com/avgupta456/github-trends)
+### 102 . [Github Trends](https://github.com/avgupta456/github-trends)
 Level up your GitHub profile readme with customizable cards including LOC statistics!
 
 📍 For example :
@@ -1644,7 +1876,7 @@ Level up your GitHub profile readme with customizable cards including LOC statis
   <img src="https://user-images.githubusercontent.com/16708871/143486536-83e85294-2839-4cf1-9e14-685c05da918b.png" alt="image" width=720>
 </p>
 
-### 99 . [Profile Readme Stats](https://github.com/teoxoy/profile-readme-stats)
+### 103 . [Profile Readme Stats](https://github.com/teoxoy/profile-readme-stats)
 Showcase your github stats on your profile README.md
 
 📍 For example :
@@ -1652,7 +1884,7 @@ Showcase your github stats on your profile README.md
   <img src="readme.png" width=720 alt="readme.png">
 </p>
 
-### 100 . [Readme Pagespeed Insights](https://github.com/ankurparihar/readme-pagespeed-insights)
+### 104 . [Readme Pagespeed Insights](https://github.com/ankurparihar/readme-pagespeed-insights)
 Google lighthouse stats of your website that you can put in readme
 
 📍 For example :
@@ -1660,7 +1892,7 @@ Google lighthouse stats of your website that you can put in readme
   <img src="https://raw.githubusercontent.com/ankurparihar/readme-pagespeed-insights/master/assets/banner.svg" width=720 alt="Readme Pagespeed Insights">
 </p>
 
-### 101 . [Wrapped](https://github.com/neat-run/wrapped)
+### 105 . [Wrapped](https://github.com/neat-run/wrapped)
 GitHub Wrapped, inspired by Spotify Wrapped
 
 📍 For example :
@@ -1668,7 +1900,7 @@ GitHub Wrapped, inspired by Spotify Wrapped
   <img src="wrapped.png" style="max-width: 100%;" max-width="100%" alt="Wrapped">
 </p>
 
-### 102 . [Pimp My Readme](https://github.com/joshdsouza8/pimp-my-readme)
+### 106 . [Pimp My Readme](https://github.com/joshdsouza8/pimp-my-readme)
 Pimp my README is an open source profile builder that you can use to add some cool components to your README profile - Made with <3 by webapp.io :)
 
 📍 For example :
@@ -1680,13 +1912,13 @@ Pimp my README is an open source profile builder that you can use to add some co
   </a>
 </p>
 
-### 103 . [Code Statistic](https://github.com/zmh-program/code-statistic)
+### 107 . [Code Statistic](https://github.com/zmh-program/code-statistic)
 Dynamically generate your GitHub statistic card! The user card is used to count the languages of all projects under the user and generate statistics, calculate total stars earned, forks acquired, followers, watchers, number of open issues, etc.
 
-### 104 . [Random Memer](https://github.com/techytushar/random-memer)
+### 108 . [Random Memer](https://github.com/techytushar/random-memer)
 Returns random meme images scraped from Memedroid
 
-### 105 . [Goodreads Readme](https://github.com/arg3t/goodreads-readme)
+### 109 . [Goodreads Readme](https://github.com/arg3t/goodreads-readme)
 This project provides a badge for sharing your current book in your github profile.
 
 📍 For example :
@@ -1694,7 +1926,7 @@ This project provides a badge for sharing your current book in your github profi
   <img alt="GoodReads" src="https://goodreads-readme.vercel.app/api/book" style="max-width: 100%;">
 </p>
 
-### 106 . [Github Readme npm Downloads](https://github.com/maddhruv/github-readme-npm-downloads)
+### 110 . [Github Readme npm Downloads](https://github.com/maddhruv/github-readme-npm-downloads)
 Show npm packages downloads ⏬ in GitHub README
 
 📍 For example :
@@ -1729,7 +1961,7 @@ Show npm packages downloads ⏬ in GitHub README
 </tbody>
 </table>
 
-### 107 . [Star History](https://github.com/lucabubi/star-history)
+### 111 . [Star History](https://github.com/lucabubi/star-history)
 A Stunning star history chart generator for Github Repositories
 
 📍 For example :
@@ -1737,7 +1969,7 @@ A Stunning star history chart generator for Github Repositories
   <img src="https://api.star-history.com/svg?repos=mdn/js-examples&type=Date" alt="Red Chart">
 </p>
 
-### 108 . [terminal-profile-card](https://github.com/GhadiChender/terminal-profile-card)
+### 112 . [terminal-profile-card](https://github.com/GhadiChender/terminal-profile-card)
 🖥️ Neofetch-style terminal card for your profile README — an ASCII portrait beside a system-info pane, rendered to plain SVG that you commit to your repo. Nothing is generated at request time, so there is no hosted endpoint to rate-limit or return a 503 at the top of your profile. Ships two themes and swaps them with `<picture>` and `prefers-color-scheme`; the info pane, colours and character grid are all driven by a TOML config.
 
 📍 For example :
@@ -1745,7 +1977,7 @@ A Stunning star history chart generator for Github Repositories
   <img width="720" src="https://raw.githubusercontent.com/GhadiChender/terminal-profile-card/main/examples/dark.svg" alt="terminal profile card">
 </p>
 
-### 109 . [GitHub Readme Zodiac](https://github.com/seuthootDev/github-readme-zodiac)
+### 113 . [GitHub Readme Zodiac](https://github.com/seuthootDev/github-readme-zodiac)
 Zodiac-themed SVG profile cards and pinned Gists from your GitHub activity
 
 📍 For example :
@@ -1753,13 +1985,152 @@ Zodiac-themed SVG profile cards and pinned Gists from your GitHub activity
   <img src="https://github-readme-zodiac.vercel.app/api/card?username=seuthootDev&width=360" alt="GitHub Readme Zodiac card" width="360">
 </p>
 
-### 110 . [GitHub Readme Chinese Zodiac](https://github.com/seuthootDev/github-readme-chinese-zodiac)
+### 114 . [GitHub Readme Chinese Zodiac](https://github.com/seuthootDev/github-readme-chinese-zodiac)
 Asian zodiac (十二生肖) SVG profile cards and pinned Gists from your GitHub activity
 
 📍 For example :
 <p align="center">
   <img src="https://github-readme-chinese-zodiac.vercel.app/api/card?username=seuthootDev&birthdate=1995-04-24&width=360" alt="GitHub Readme Chinese Zodiac card" width="360">
 </p>
+
+### 111 . [gh-stats](https://gh-stats.com)
+One SVG card for your whole profile: a score out of 100, contribution timeline, top collaborators, language breakdown, commit streaks and tags worked out from your repos. Five themes, GitHub dark/light auto-switching, one line of markdown, no signup.
+
+📍 For example :
+<p align="center">
+  <img width="420" src="https://gh-stats.com/api/ShayManor" alt="gh-stats card">
+</p>
+
+### 112 . [AI-Atlas](https://getaiatlas.com/?ref=beautify-github-profile)
+A live card that maps your AI engineering skills across six fields (Machine Learning, Computer Vision, Data Science, NLP & LLMs, AI Agents, MLOps), scored from the code in your public repositories rather than stars or followers, with a global leaderboard rank. Map your profile once and the card updates whenever you rescan. One line of markdown, free.
+
+📍 For example :
+<p align="center">
+  <img width="420" src="https://getaiatlas.com/api/badge/pop123-ux" alt="AI-Atlas card">
+</p>
+
+### 115 . [Terminal Typing SVG](https://github.com/VaidikV/terminal-typing-svg)
+
+Terminal-style typing animations, GitHub stats cards, and contribution heatmaps rendered as SVG via a Cloudflare Worker.
+
+📍 For example :
+
+![Terminal Typing SVG demo](https://terminal-typing-svg.vaidikv.workers.dev/?lines=%24%20whoami;terminal-typing-svg;%24%20cat%20mission.txt;beautiful%20typing%20animations%20for%20your%20README;no%20server.%20no%20php.%20just%20a%20url.)
+
+### 116 . [Readme X Cards](https://github.com/seuthootDev/readme-x-cards)
+
+X (Twitter) profile, latest post and multi-post cards for your README as SVG. Six themes, light/dark mode via `<picture>`, no token or sign-up. Build the snippet on the [generator page](https://readme-x-cards.vercel.app).
+
+📍 For example :
+
+<p align="center">
+  <img width="450" src="https://readme-x-cards.vercel.app/api/profile?user=Seuthoot&theme=aurora" alt="Readme X Cards profile card">
+</p>
+
+### 117 . [Stard](https://github.com/armanckeser/stard)
+
+Cards made from your GitHub stars: your top four repos as posters, short reviews in your own words, and your GitHub Lists. Each poster is filled up to a line showing how busy the repo was over the past year. Type any username, pick the repos and copy the Markdown. No token or sign-in.
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://stard.armanckeser.com/api/card/top4.svg?user=octocat&repos=astral-sh%2Fuv%2Cimmich-app%2Fimmich%2CBurntSushi%2Fripgrep%2Csveltejs%2Fsvelte" alt="Stard top four card">
+</p>
+
+### 118 . [Markdown Chess](https://github.com/DBordeleau/markdown-chess)
+
+A chess game for your profile README that visitors play by clicking the board itself. Click a piece, then click a square, and it moves. Every visitor shares one board. It runs on a Cloudflare Worker that fits in the free plan, and the README has the steps to host your own.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://github.com/DBordeleau"><img width="272" src="https://profile-chess.bannon-pay.workers.dev/board.svg" alt="Markdown Chess board"></a>
+</p>
+
+### 119 . [AutoHorse](https://github.com/autohorsetoplab/autohorse)
+
+Swiss spec-sheet GitHub profile SVG cards (495×195) with a 5-axis radar chart and zero rate-limits. Includes paper and dark themes (light/dark auto-switching via `<picture>`), edge-cached on Cloudflare Workers with no token or sign-up. Build and preview snippets on [autohorse.top](https://autohorse.top).
+
+📍 For example :
+
+<p align="center">
+  <img width="495" src="https://autohorse.top/api/card/torvalds.svg" alt="AutoHorse GitHub Spec-Sheet Card">
+</p>
+
+### 120 . [Open Source Tree](https://github.com/jakalijey/open-source-tree)
+
+Your last twelve months of open source as a living 3D tree. Each merged pull request in someone else's repository is a leaf, the projects they went to are the roots, outside contributors are birds, package downloads are fireflies, and your best OpenSSF criticality score is the phase of the moon. A GitHub Action redraws it every night as an animated image, and clicking it opens the scene so you can walk around the tree. No server and no sign-up.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://jakalijey.github.io/open-source-tree/?u=jakalijey"><img width="720" src="https://raw.githubusercontent.com/jakalijey/open-source-tree/main/docs/tree.webp" alt="Open Source Tree"></a>
+</p>
+
+### 121 . [GitReceipt](https://github.com/gitreceipt/gitreceipt)
+
+Verifiable static SVG receipts for your merged external open-source pull requests. Generated on a dedicated `gitreceipt-data` branch via GitHub Actions with zero PAT and zero backend servers, featuring 4 light/dark themes (`receipt`, `github`, `emission`, `rail`) and client-side offline verification at [gitreceipt.org](https://gitreceipt.org/).
+
+📍 For example :
+
+<p align="center">
+  <a href="https://gitreceipt.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-dark.svg" />
+      <img width="348" src="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-light.svg" alt="GitReceipt external open-source PR ledger card" />
+    </picture>
+  </a>
+</p>
+
+### 122 . [GitHub Widgets Community](https://github.com/mrcandev/github-widgets-community)
+
+Build a contribution streak or repository language chart in the [editor](https://widgets.mrcan.dev/?lang=en). Embed the live card or use GitHub Actions to save the SVG in your own repository.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=dark&amp;lang=en" />
+    <img width="480" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=light&amp;lang=en" alt="Code by language in SimerayCom/tugra" />
+  </picture>
+</p>
+### 123 . [T180 GitGalaxy](https://github.com/TPECKA180/T180-GitGalaxy)
+
+Transform your repositories, releases and commits into an animated SVG galaxy, automatically updated through GitHub Actions.
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg" alt="T180 GitGalaxy" />
+</p>
+
+### 124 . [Print My Year](https://github.com/StayPirate/print-my-year)
+
+A GitHub Action that turns your contribution graph into an animated SVG: a 3D printer that prints your year, layer by layer.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StayPirate/print-my-year/print-my-year/dark.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/StayPirate/print-my-year/print-my-year/light.svg" alt="Print My Year" />
+  </picture>
+</p>
+
+### 125 . [GitHub Profile Circuit](https://github.com/MatinBodaghi/github-profile-circuit)
+
+A zero-dependency GitHub Action (Python 3 stdlib only) that turns your contribution graph into an animated printed circuit board SVG with 5 solder-mask themes, horizontal signal pulses, and dark/light mode support.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" alt="GitHub Profile Circuit" />
+  </picture>
+</p>
+
 
 </details>
 
@@ -1798,6 +2169,14 @@ Showcase your skills on your Github readme or resumé with ease ✨
   <img height="32" width="32" src="https://cdn.simpleicons.org/simpleicons/orange/pink" />
   <img height="32" width="32" src="https://cdn.simpleicons.org/simpleicons/_/eee" />
   <img height="32" width="32" src="https://cdn.simpleicons.org/simpleicons/eee/_" />
+</p>
+
+### 4 . [icon-marquee](https://github.com/gian-gg/icon-marquee)
+Scrolling marquees and static rows of tech icons, served as SVG — drop one into your README with a plain `<img>` tag
+
+📍 For example :
+<p align="center">
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=js,ts,react,nextjs,svelte,vue,tailwind,bun,nodejs,docker,postgres,redis,go,rust,python&width=1000" alt="icon-marquee">
 </p>
 
 ---
@@ -1891,6 +2270,14 @@ Generate beautiful, dynamic GitHub profile cards in seconds — Netflix, X (Twit
   <img src="https://coolreadme.xyz/api/cinematic?user=yerdaulet-damir&status=BUILDING+AI+AGENTS&focus=Agentic+workflows+%26+open-source&accent=%23A78BFA" alt="cinematic profile card" width="49%" />
 </p>
 
+### 11 . [GitSkins](https://www.gitskins.com/readme-builder)
+Type a GitHub username and GitSkins fills 30+ README designs with your real repos, languages and contributions, including animated headers, 3D contribution cities and stat cards. Copy the Markdown or publish it to your profile in one click. Free designs plus optional Pro ones.
+
+📍 For example :
+<p align="center">
+  <img width="720" src="https://www.gitskins.com/og/readme.jpg" alt="GitSkins README generator">
+</p>
+
 ---
 
 </details>
@@ -1923,3 +2310,76 @@ All the Microsoft animated fluent emojis are available in one place and ready to
 # Give A Star ⭐
 
 You can also give this repository a star to show more people and they can use this repository
+
+<a id="support-me"></a>
+
+# Support Me ❤️
+
+If this repository helped you, you can support me voluntarily so I can keep maintaining it and building more free tools. Everything here stays free, no pressure. 🙏
+
+<details>
+ <summary><strong>Click to expand list</strong></summary>
+
+Each address supports its network's native coin and the tokens on that network.
+
+### Crypto
+
+**TON**
+
+```
+UQBF_lHUaChxVW1ALJOXAAxTezTh0wdnDpPPfYeHxghbaHir
+```
+
+**Ethereum & EVM-compatible networks**
+
+Ethereum, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Monad, Hyperliquid, Arc, Robinhood
+
+```
+0x07b52D276215E77962F3C994B1C5c5E829D88231
+```
+
+**Solana (SOL)**
+
+```
+DcKQymDJstLBWZjLNrdFibtmGgax4YkJM52pmM2Si42G
+```
+
+**Bitcoin (BTC)**
+
+```
+bc1plw30ju7p042yevgrdrjf27apskfpyczmf2g743u7e53wgurk4xhsjwczk3
+```
+
+**Litecoin (LTC)**
+
+```
+ltc1pq3gp6fsf7v4spph3dkz8jlml0cvw2g4l699qwzvsxkqmh4twm0lqc8yszu
+```
+
+**Bitcoin Cash (BCH)**
+
+```
+qp09n7y2564urmc6ucrf80hvr8gv668gwckp0xxuq7
+```
+
+**Dogecoin (DOGE)**
+
+```
+DBnhm3h44wDZCpMvBHULbwG87iMi2uf7gt
+```
+
+**Tron (TRX)**
+
+```
+TGn5EoNHrLDdG57VvxH99V9HX6iQesbQac
+```
+
+### Bank Card (Iran)
+
+**Reza Shakeri**
+
+```
+6219 8618 0808 5970
+```
+
+</details>
