@@ -1862,6 +1862,35 @@ A live daily SVG badge displaying the deterministic Chinese Sexagenary Cycle (He
   </a>
 </div>
 
+### 116 . [Contribution Invaders](https://github.com/KrasimirKralev/contribution-invaders)
+
+A GitHub Action that turns your contribution graph into a self-playing arcade game: a ship shoots down one invader for every day you contributed. It draws an animated SVG in a light and a dark version, with a new game every day.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-dark.svg" alt="Contribution Invaders: a made-up contribution year played as an arcade game" />
+  </picture>
+</p>
+
+### 117 . [commits.sh](https://commits.sh/badges)
+
+Your GitHub contributions as a stock chart: a year of contributions per day drawn as candles, plus 52-week commits, peak week, busiest day, active days and streaks. A live SVG card for any username, with no token, sign-up or GitHub Action, in light and dark versions. Copy yours from the [badge page](https://commits.sh/badges). An optional Mac app adds AI token usage cards.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://commits.sh/maxmoneycash">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=dark" />
+      <img width="480" src="https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=light" alt="commits.sh card: GitHub contributions per day as a candle chart, with a 52-week snapshot" />
+    </picture>
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
@@ -2128,6 +2157,20 @@ A zero-dependency GitHub Action (Python 3 stdlib only) that turns your contribut
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-light.svg" />
     <img width="720" src="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" alt="GitHub Profile Circuit" />
+  </picture>
+</p>
+
+### 126 . [mootrics](https://github.com/Navesz/mootrics)
+
+Your contribution graph as a pasture where a UFO steals the cows. A zero-dependency GitHub Action that draws animated SVGs in dark, light and phone versions, with 6 themes and 4 animals. Try it with your username in the [playground](https://navesz.github.io/mootrics/).
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-dark.svg" alt="mootrics: a contribution graph drawn as a pasture, with a UFO beaming up a cow" />
   </picture>
 </p>
 
