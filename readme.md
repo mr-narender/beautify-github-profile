@@ -1891,6 +1891,20 @@ Your GitHub contributions as a stock chart: a year of contributions per day draw
   </a>
 </p>
 
+### 118 . [Machcone](https://github.com/taiwancapex/machcone)
+
+Shows where your merged pull requests ended up: the npm, PyPI and Cargo packages of the projects that merged them, and how many packages depend on each. No token, sign-up or GitHub Action. Make a map once at [machcone.taiwancapex.com](https://machcone.taiwancapex.com), then copy the card with "Add to README".
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" />
+    <img width="480" src="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" alt="Machcone card of an invented account: three packages with the number of packages that depend on each" />
+  </picture>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
@@ -2172,6 +2186,16 @@ Your contribution graph as a pasture where a UFO steals the cows. A zero-depende
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-light.svg" />
     <img width="720" src="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-dark.svg" alt="mootrics: a contribution graph drawn as a pasture, with a UFO beaming up a cow" />
   </picture>
+</p>
+
+### 127 . [repo-beetles](https://github.com/vanthienha199/repo-beetles)
+
+Every public repo of a GitHub account becomes a beetle pinned in a museum drawer. Forks grow the horns, stars colour the pin, repo size makes the body and old repos get grooves. It saves one SVG for your profile README and needs no packages. Try it with your username on the [page](https://vanthienha199.github.io/repo-beetles/).
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://raw.githubusercontent.com/vanthienha199/repo-beetles/main/gallery/nasa.svg" alt="repo-beetles: the public repos of the account nasa drawn as 24 beetles in a museum drawer" />
 </p>
 
 
