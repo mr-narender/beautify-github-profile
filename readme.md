@@ -407,6 +407,14 @@ A small market-stall sign for your profile README that links to your stall: one 
   <a href="https://juw12.github.io/makerstall/?u=juw12"><img src="https://juw12.github.io/makerstall/badge.svg" alt="My stall on Makerstall"></a>
 </p>
 
+### 35 . [Buy Me a Tokens badge](https://github.com/Renanuya/buymeatokens-oss)
+A live SVG badge for your README that shows how much support you have received for the AI tools behind your projects. It links to your support page and comes in several styles and themes. Sign in with GitHub at [buymeatokens.com](https://buymeatokens.com) and copy the badge.
+
+📍 For example :
+<p align="center">
+  <a href="https://buymeatokens.com/renanuya"><img src="https://buymeatokens.com/api/badge/renanuya?style=pill" alt="Buy me AI tokens"></a>
+</p>
+
 ---
 
 </details>
@@ -1903,6 +1911,18 @@ Shows where your merged pull requests ended up: the npm, PyPI and Cargo packages
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" />
     <img width="480" src="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" alt="Machcone card of an invented account: three packages with the number of packages that depend on each" />
   </picture>
+</p>
+
+### 119 . [Git by Rail](https://github.com/kkm6744/git-by-rail)
+
+Turn 52 weeks of GitHub contributions into a pixel train. Each carriage holds one week, and brighter windows mark busier days. A pointer on the calendar follows the carriage crossing the bridge. [Open the editor](https://kkm6744.github.io/git-by-rail/?theme=aurora&strip=1) to export an animated SVG for your README, or use the GitHub Action to update it daily.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://kkm6744.github.io/git-by-rail/?theme=aurora&amp;strip=1">
+    <img width="720" src="https://raw.githubusercontent.com/kkm6744/git-by-rail/v1.1.0/media/aurora.svg" alt="A train crosses a bridge under the northern lights. The seven windows on each carriage match the days in one column of the sample calendar below." />
+  </a>
 </p>
 
 ### Outdated
